@@ -1,0 +1,26 @@
+path,path_label,tier,is_crosspath,code,name,capex_hard,sellback_rate,sellback_value,auto_collect,is_bank,opt_withdraw_round,opt_cycle_payout,eff_income_per_round,eff_income_lockup_adj,lockup_haircut_pct,per_round_roic,per_round_roic_lockup_adj,payback_rounds_avg,payback_rounds_realized,payback_rounds_net_sellback,moic_20r_nosell,moic_20r_sell,moic_40r_nosell,moic_40r_sell
+base,Base Tower,0,FALSE,0-0-0,Banana Farm,1350,0.7,945,FALSE,FALSE,1,NA,80,80,0,0.0593,0.0593,16.88,17,5.06,1.185,1.885,2.37,3.07
+top,Production (Top Path),1,FALSE,1-0-0,Increased Production,1890,0.7,1323,FALSE,FALSE,1,NA,120,120,0,0.0635,0.0635,15.75,16,4.72,1.27,1.97,2.54,3.24
+top,Production (Top Path),2,FALSE,2-0-0,Greater Production,2540,0.7,1778,FALSE,FALSE,1,NA,160,160,0,0.063,0.063,15.88,16,4.76,1.26,1.96,2.52,3.22
+top,Production (Top Path),3,FALSE,3-0-0,Banana Plantation,5780,0.7,4046,FALSE,FALSE,1,NA,320,320,0,0.0554,0.0554,18.06,19,5.42,1.107,1.807,2.215,2.915
+top,Production (Top Path),4,FALSE,4-0-0,Banana Research Facility,26300,0.7,18410,FALSE,FALSE,1,NA,1500,1500,0,0.057,0.057,17.53,18,5.26,1.141,1.841,2.281,2.981
+top,Production (Top Path),5,FALSE,5-0-0,Banana Central,150500,0.7,105350,FALSE,FALSE,1,NA,6000,6000,0,0.0399,0.0399,25.08,26,7.53,0.797,1.497,1.595,2.295
+middle,Finance & Credit (Middle Path),1,FALSE,0-1-0,Long Life Bananas,1675,0.7,1172,FALSE,FALSE,1,NA,80,80,0,0.0478,0.0478,20.94,21,6.29,0.955,1.655,1.91,2.61
+middle,Finance & Credit (Middle Path),2,FALSE,0-2-0,Valuable Bananas,2540,0.7,1778,FALSE,FALSE,1,NA,100,100,0,0.0394,0.0394,25.4,26,7.62,0.787,1.487,1.575,2.275
+middle,Finance & Credit (Middle Path),3,FALSE,0-3-0,Monkey Bank,6480,0.7,4536,TRUE,TRUE,12,7000,583.33,403.01,0.3091,0.09,0.0622,11.11,12,3.33,1.629,2.329,3.44,4.14
+middle,Finance & Credit (Middle Path),4,FALSE,0-4-0,IMF Loan,14255,0.7,9978,TRUE,TRUE,14,10000,714.29,459.44,0.3568,0.0501,0.0322,19.96,28,5.99,0.861,1.561,1.93,2.63
+middle,Finance & Credit (Middle Path),5,FALSE,0-5-0,Monkey-Nomics,122255,0.7,85578,TRUE,TRUE,14,10000,9714.29,9459.44,0.3568,0.0795,0.0774,12.59,14,3.78,1.573,2.273,3.17,3.87
+bottom,Commercialization (Bottom Path),1,FALSE,0-0-1,EZ Collect,1620,0.7,1134,FALSE,FALSE,1,NA,80,80,0,0.0494,0.0494,20.25,21,6.08,0.988,1.688,1.975,2.675
+bottom,Commercialization (Bottom Path),2,FALSE,0-0-2,Banana Salvage,2050,0.8,1640,FALSE,FALSE,1,NA,80,80,0,0.039,0.039,25.62,26,5.12,0.78,1.58,1.561,2.361
+bottom,Commercialization (Bottom Path),3,FALSE,0-0-3,Marketplace,4965,0.8,3972,TRUE,FALSE,1,NA,320,320,0,0.0645,0.0645,15.52,16,3.1,1.289,2.089,2.578,3.378
+bottom,Commercialization (Bottom Path),4,FALSE,0-0-4,Central Market,21165,0.8,16932,TRUE,FALSE,1,NA,1120,1120,0,0.0529,0.0529,18.9,19,3.78,1.058,1.858,2.117,2.917
+bottom,Commercialization (Bottom Path),5,FALSE,0-0-5,Monkey Wall Street,96765,0.8,77412,TRUE,FALSE,1,NA,5120,5120,0,0.0529,0.0529,18.9,19,3.78,1.058,1.858,2.116,2.916
+top,Production (Top Path),3,TRUE,3-2-0,Banana Plantation (3-2-0),6970,0.7,4879,FALSE,FALSE,1,NA,400,400,0,0.0574,0.0574,17.42,18,5.23,1.148,1.848,2.296,2.996
+top,Production (Top Path),4,TRUE,4-2-0,Banana Research Facility (4-2-0),27490,0.7,19243,FALSE,FALSE,1,NA,1875,1875,0,0.0682,0.0682,14.66,15,4.4,1.364,2.064,2.728,3.428
+top,Production (Top Path),5,TRUE,5-2-0,Banana Central (5-2-0),151690,0.7,106183,FALSE,FALSE,1,NA,7500,7500,0,0.0494,0.0494,20.23,21,6.07,0.989,1.689,1.978,2.678
+middle,Finance & Credit (Middle Path),3,TRUE,2-3-0,Monkey Bank (2-3-0),7670,0.7,5369,TRUE,TRUE,10,7000,700,518.76,0.2589,0.0913,0.0676,10.96,20,3.29,1.825,2.525,3.651,4.351
+middle,Finance & Credit (Middle Path),4,TRUE,2-4-0,IMF Loan (2-4-0),15445,0.7,10812,TRUE,TRUE,12,10000,833.33,575.72,0.3091,0.054,0.0373,18.53,24,5.56,0.98,1.68,2.063,2.763
+middle,Finance & Credit (Middle Path),5,TRUE,2-5-0,Monkey-Nomics (2-5-0),123445,0.7,86412,TRUE,TRUE,12,10000,9833.33,9575.72,0.3091,0.0797,0.0776,12.55,13,3.77,1.581,2.281,3.174,3.874
+bottom,Commercialization (Bottom Path),3,TRUE,2-0-3,Marketplace (2-0-3),6155,0.8,4924,TRUE,FALSE,1,NA,400,400,0,0.065,0.065,15.39,16,3.08,1.3,2.1,2.6,3.4
+bottom,Commercialization (Bottom Path),4,TRUE,2-0-4,Central Market (2-0-4),22355,0.8,17884,TRUE,FALSE,1,NA,1400,1400,0,0.0626,0.0626,15.97,16,3.19,1.253,2.053,2.505,3.305
+bottom,Commercialization (Bottom Path),5,TRUE,2-0-5,Monkey Wall Street (2-0-5),97955,0.8,78364,TRUE,FALSE,1,NA,5400,5400,0,0.0551,0.0551,18.14,19,3.63,1.103,1.903,2.205,3.005
