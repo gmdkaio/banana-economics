@@ -1,0 +1,25 @@
+# Local project docs and notes (kept local per project rule)
+AGENTS.md
+docs/
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# R / Quarto
+.Rlib/
+.Rhistory
+.RData
+.Rproj.user/
+.quarto/
+_freeze/
+report/*_files/
+report/*.html
+report/*.pdf
+_site/
+
+# Large/raw downloaded snapshots (re-fetchable via src/ingest/)
+data/raw/*
+!data/raw/manifest.json
