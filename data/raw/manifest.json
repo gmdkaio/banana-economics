@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-27T21:44:18.476880+00:00",
+  "files": [
+    {
+      "file": "data/raw/owid_banana_yields.csv",
+      "url": "https://ourworldindata.org/grapher/banana-yields.csv?v=1&csvType=full&useColumnShortNames=false",
+      "bytes": 312625,
+      "sha256": "068405a767c8770a9bc7f8f6a504ec99f7ed7efcf545518c8644673b6af62619",
+      "fetched_at": "2026-12-27T21:44:07.334087+00:00",
+      "note": "OWID / FAOSTAT banana yields (t/ha)"
+    },
+    {
+      "file": "data/raw/owid_banana_yields.metadata.json",
+      "url": "https://ourworldindata.org/grapher/banana-yields.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+      "bytes": 1381,
+      "sha256": "d6bf0e64ba46c2020544b59ed74212ac7f7ea3e0020caa5f4aaf715e7e82007e",
+      "fetched_at": "2026-12-27T21:44:07.613194+00:00",
+      "note": "OWID banana yields metadata"
+    },
+    {
+      "file": "data/raw/owid_banana_production.csv",
+      "url": "https://ourworldindata.org/grapher/banana-production.csv?v=1&csvType=full&useColumnShortNames=false",
+      "bytes": 303156,
+      "sha256": "acb801722adf142c4467ead1b92e6fb53f243cb5db37bea24df161976aac0910",
+      "fetched_at": "2026-12-27T21:44:07.706202+00:00",
+      "note": "OWID / FAOSTAT banana production (tonnes)"
+    },
+    {
+      "file": "data/raw/worldbank_pink_sheet_monthly.xlsx",
+      "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "bytes": 588632,
+      "sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
+      "fetched_at": "2026-12-27T21:44:08.375806+00:00",
+      "note": "World Bank Commodity Markets Pink Sheet monthly prices"
+    },
+    {
+      "file": "data/raw/ibge_pam_5457_metadata.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/5457/metadados",
+      "bytes": 6866,
+      "sha256": "58d031b2fa01e034a121d51e9e42037ce09f1a6600c565593525dedbf4455855",
+      "fetched_at": "2026-12-27T21:44:08.775382+00:00",
+      "note": "IBGE SIDRA PAM Table 5457 metadata"
+    },
+    {
+      "file": "data/raw/ibge_pam_5457_uf_2008_2025.json",
+      "url": "https://apisidra.ibge.gov.br/values/t/5457/n1/all/n3/all/v/216,214,112,215/p/2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025/c782/40136?formato=json",
+      "bytes": 440329,
+      "sha256": "a19fac1502e3c9702b3d5b46c3c0aa9644016cb34a8572a19b77cc8922e8a28f",
+      "fetched_at": "2026-12-27T21:44:08.967475+00:00",
+      "note": "IBGE PAM 5457 Banana Brazil + States (2008-2025, c782=40136)"
+    },
+    {
+      "file": "data/raw/ibge_pam_5457_muni_2025.json",
+      "url": "https://apisidra.ibge.gov.br/values/t/5457/n6/all/v/216,214,112,215/p/2025/c782/40136?formato=json",
+      "bytes": 4818387,
+      "sha256": "eb3c2eb9d598465f1a870d0a419aff02e1fde51360c2cc0072cedfe3d627f6ab",
+      "fetched_at": "2026-12-27T21:44:10.006896+00:00",
+      "note": "IBGE PAM 5457 Banana all municipalities (2025)"
+    },
+    {
+      "file": "data/raw/conab_banana_costs.xlsx",
+      "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/custos-de-producao/arquivos-custo-de-producao/agricolas/serie-historica-custos-banana-2008-a-2026.xlsx",
+      "bytes": 894775,
+      "sha256": "e21d2afa3e704f4e334a4642dbbc28ed82ac29ab047ac6c93ee7672038c439e1",
+      "fetched_at": "2026-12-27T21:44:10.941972+00:00",
+      "note": "CONAB historical banana cost of production spreadsheet (2008-2026)"
+    },
+    {
+      "file": "data/raw/bcb_selic_meta_432.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2017&dataFinal=27/12/2026",
+      "bytes": 136973,
+      "sha256": "6039e67e89687011cbcec1cfb986150247914977a2d09116d5d39e88585f69c5",
+      "fetched_at": "2026-12-27T21:44:16.863893+00:00",
+      "note": "BCB SGS 432 Meta Selic (% p.a., daily)"
+    },
+    {
+      "file": "data/raw/bcb_selic_monthly_4189.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4189/dados?formato=json&dataInicial=01/01/2008&dataFinal=27/12/2026",
+      "bytes": 8576,
+      "sha256": "b005f7a9ac13fe1a6c71935b16f62f10e162dee6cc22266f228024cd431f07ea",
+      "fetched_at": "2026-12-27T21:44:16.931450+00:00",
+      "note": "BCB SGS 4189 Selic monthly annualized (% p.a.)"
+    },
+    {
+      "file": "data/raw/bcb_ipca_monthly_433.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/2008&dataFinal=27/12/2026",
+      "bytes": 8413,
+      "sha256": "505d71619ac40b7fd8110a37d3bac13f7fb50124edc8e21c909a0ff7326ca05f",
+      "fetched_at": "2026-12-27T21:44:16.983062+00:00",
+      "note": "BCB SGS 433 IPCA monthly inflation (%)"
+    },
+    {
+      "file": "data/raw/bcb_usd_brl_monthly_3698.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3698/dados?formato=json&dataInicial=01/01/2008&dataFinal=27/12/2026",
+      "bytes": 8854,
+      "sha256": "7aaf59b79c60ecc223207f2b238855bdf4552d4d447a4b15d7ab0600529d0762",
+      "fetched_at": "2026-12-27T21:44:17.034601+00:00",
+      "note": "BCB SGS 3698 USD/BRL monthly average sell rate"
+    },
+    {
+      "file": "data/raw/sec_companyfacts_dole.json",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001857475.json",
+      "bytes": 1453948,
+      "sha256": "0e41379faac111358a5428c0063388d9dd5fd046f8ea399cabedb31dcc4e979d",
+      "fetched_at": "2026-12-27T21:44:17.945925+00:00",
+      "note": "SEC EDGAR XBRL companyfacts for DOLE (CIK 0001857475)"
+    },
+    {
+      "file": "data/raw/sec_companyfacts_fdp.json",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001047340.json",
+      "bytes": 3851089,
+      "sha256": "f089e477eafd39614fdba393d6565641d39eaf9a6fbdb3ecf57213d9842d7725",
+      "fetched_at": "2026-12-27T21:44:18.475866+00:00",
+      "note": "SEC EDGAR XBRL companyfacts for FDP (CIK 0001047340)"
+    }
+  ],
+  "errors": []
+}

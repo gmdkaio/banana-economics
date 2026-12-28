@@ -1,0 +1,26 @@
+path,path_label,tier,is_crosspath,code,name,cost_medium,cost_hard,cumulative_cost_hard,direct_income_per_round,bank_deposit_per_round,bank_interest_rate,bank_capacity,ability_cash_grant,ability_creates_debt,auto_collect,sellback_rate,footprint_units
+base,Base Tower,0,false,0-0-0,Banana Farm,1250,1350,1350,80.0,0.0,0.0,0.0,0.0,false,false,0.7,30
+top,Production (Top Path),1,false,1-0-0,Increased Production,500,540,1890,120.0,0.0,0.0,0.0,0.0,false,false,0.7,30
+top,Production (Top Path),2,false,2-0-0,Greater Production,600,650,2540,160.0,0.0,0.0,0.0,0.0,false,false,0.7,30
+top,Production (Top Path),3,false,3-0-0,Banana Plantation,3000,3240,5780,320.0,0.0,0.0,0.0,0.0,false,false,0.7,30
+top,Production (Top Path),4,false,4-0-0,Banana Research Facility,19000,20520,26300,1500.0,0.0,0.0,0.0,0.0,false,false,0.7,30
+top,Production (Top Path),5,false,5-0-0,Banana Central,115000,124200,150500,6000.0,0.0,0.0,0.0,0.0,false,false,0.7,30
+middle,Finance & Credit (Middle Path),1,false,0-1-0,Long Life Bananas,300,325,1675,80.0,0.0,0.0,0.0,0.0,false,false,0.7,30
+middle,Finance & Credit (Middle Path),2,false,0-2-0,Valuable Bananas,800,865,2540,100.0,0.0,0.0,0.0,0.0,false,false,0.7,30
+middle,Finance & Credit (Middle Path),3,false,0-3-0,Monkey Bank,3650,3940,6480,0.0,225.0,0.15,7000.0,0.0,false,true,0.7,30
+middle,Finance & Credit (Middle Path),4,false,0-4-0,IMF Loan,7200,7775,14255,0.0,225.0,0.15,10000.0,9000.0,true,true,0.7,30
+middle,Finance & Credit (Middle Path),5,false,0-5-0,Monkey-Nomics,100000,108000,122255,0.0,225.0,0.15,10000.0,9000.0,false,true,0.7,30
+bottom,Commercialization (Bottom Path),1,false,0-0-1,EZ Collect,250,270,1620,80.0,0.0,0.0,0.0,0.0,false,false,0.7,30
+bottom,Commercialization (Bottom Path),2,false,0-0-2,Banana Salvage,400,430,2050,80.0,0.0,0.0,0.0,0.0,false,false,0.8,30
+bottom,Commercialization (Bottom Path),3,false,0-0-3,Marketplace,2700,2915,4965,320.0,0.0,0.0,0.0,0.0,false,true,0.8,30
+bottom,Commercialization (Bottom Path),4,false,0-0-4,Central Market,15000,16200,21165,1120.0,0.0,0.0,0.0,0.0,false,true,0.8,30
+bottom,Commercialization (Bottom Path),5,false,0-0-5,Monkey Wall Street,70000,75600,96765,5120.0,0.0,0.0,0.0,0.0,false,true,0.8,30
+top,Production (Top Path),3,true,3-2-0,Banana Plantation (3-2-0),1100,1190,6970,400.0,0.0,0.0,0.0,0.0,false,false,0.7,30
+top,Production (Top Path),4,true,4-2-0,Banana Research Facility (4-2-0),1100,1190,27490,1875.0,0.0,0.0,0.0,0.0,false,false,0.7,30
+top,Production (Top Path),5,true,5-2-0,Banana Central (5-2-0),1100,1190,151690,7500.0,0.0,0.0,0.0,0.0,false,false,0.7,30
+middle,Finance & Credit (Middle Path),3,true,2-3-0,Monkey Bank (2-3-0),1100,1190,7670,0.0,325.0,0.15,7000.0,0.0,false,true,0.7,30
+middle,Finance & Credit (Middle Path),4,true,2-4-0,IMF Loan (2-4-0),1100,1190,15445,0.0,325.0,0.15,10000.0,9000.0,true,true,0.7,30
+middle,Finance & Credit (Middle Path),5,true,2-5-0,Monkey-Nomics (2-5-0),1100,1190,123445,0.0,325.0,0.15,10000.0,9000.0,false,true,0.7,30
+bottom,Commercialization (Bottom Path),3,true,2-0-3,Marketplace (2-0-3),1100,1190,6155,400.0,0.0,0.0,0.0,0.0,false,true,0.8,30
+bottom,Commercialization (Bottom Path),4,true,2-0-4,Central Market (2-0-4),1100,1190,22355,1400.0,0.0,0.0,0.0,0.0,false,true,0.8,30
+bottom,Commercialization (Bottom Path),5,true,2-0-5,Monkey Wall Street (2-0-5),1100,1190,97955,5400.0,0.0,0.0,0.0,0.0,false,true,0.8,30
